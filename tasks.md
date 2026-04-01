@@ -6,3 +6,4 @@
 - Reviewed team feedback  
 - Fixed minor issues in task list  
 - Added deadline reminders  
+- Discussed with guild members  
